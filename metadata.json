@@ -1,0 +1,8 @@
+{
+  "name": "Nasvert - Professional Trading Signals",
+  "description": "A modern SaaS dashboard for professional Forex, Crypto, and Commodity trading signals with real-time updates and role-based access.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
